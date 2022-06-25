@@ -6,3 +6,4 @@
 * look into: https://github.com/eth-p/bat-extras#scripts
 * look into: https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager-working-with-install-plugin.html#install-plugin-verify
 * look into: https://github.com/awslabs/awscli-aliases
+* look into: ventoy
