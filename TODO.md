@@ -7,3 +7,4 @@
 * look into: https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager-working-with-install-plugin.html#install-plugin-verify
 * look into: https://github.com/awslabs/awscli-aliases
 * look into: ventoy
+* enable Docker BuildKit by default: /etc/docker/daemon.json - `{"features":{"buildkit":true}}`
