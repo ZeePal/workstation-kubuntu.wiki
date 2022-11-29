@@ -9,3 +9,4 @@
 * look into: ventoy
 * enable Docker BuildKit by default: /etc/docker/daemon.json - `{"features":{"buildkit":true}}`
 * add `force_display = true` for `~/.config/starship.toml` under `[aws]`
+* `git config --global init.defaultBranch main`
