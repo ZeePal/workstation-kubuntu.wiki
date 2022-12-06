@@ -10,3 +10,4 @@
 * enable Docker BuildKit by default: /etc/docker/daemon.json - `{"features":{"buildkit":true}}`
 * add `force_display = true` for `~/.config/starship.toml` under `[aws]`
 * `git config --global init.defaultBranch main`
+* add `s3 =\n    signature_version = s3v4` to `get_aws_sso_profiles`
