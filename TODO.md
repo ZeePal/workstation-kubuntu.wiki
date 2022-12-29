@@ -13,3 +13,5 @@
 * add `s3 =\n    signature_version = s3v4` to `get_aws_sso_profiles`
 * add `apt install most`
 * add `alias man="PAGER=most man"`
+* add `pip install ipython`
+* add `~/.ipython/profile_default/startup/imports.py` (boto3, requests, re, etc)
