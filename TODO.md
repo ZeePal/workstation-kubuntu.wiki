@@ -15,3 +15,4 @@
 * add `alias man="PAGER=most man"`
 * add `pip install ipython`
 * add `~/.ipython/profile_default/startup/imports.py` (boto3, requests, re, etc)
+* investigate using https://github.com/rcaloras/bash-preexec to save the command before executing it
