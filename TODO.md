@@ -16,3 +16,6 @@
 * add `pip install ipython`
 * add `~/.ipython/profile_default/startup/imports.py` (boto3, requests, re, etc)
 * investigate using https://github.com/rcaloras/bash-preexec to save the command before executing it
+* update alias `tp` with `-out plan.tfplan`
+* add `alias tpa="terraform apply -parallelism=1000 plan.tfplan"`
+* investigate into `gcloud beta terraform vet`
