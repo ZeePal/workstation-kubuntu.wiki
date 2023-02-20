@@ -19,3 +19,4 @@
 * update alias `tp` with `-out plan.tfplan`
 * add `alias tpa="terraform apply -parallelism=1000 plan.tfplan"`
 * investigate into `gcloud beta terraform vet`
+* investigate bug in `get_aws_sso_profiles` for multiple alias's to same account
