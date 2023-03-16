@@ -20,3 +20,5 @@
 * add `alias tpa="terraform apply -parallelism=1000 plan.tfplan"`
 * investigate into `gcloud beta terraform vet`
 * investigate bug in `get_aws_sso_profiles` for multiple alias's to same account
+* add alias/function for: `openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero`
+* add alias for: `shred -f -u -v -z --random-source=<(openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero)`
