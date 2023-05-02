@@ -22,3 +22,20 @@
 * investigate bug in `get_aws_sso_profiles` for multiple alias's to same account
 * add alias/function for: `openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero`
 * add alias for: `shred -f -u -v -z --random-source=<(openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero)`
+* add alias `mvd` for:
+```
+function mvd {
+    for file in "$@"; do
+        local enabled_name="${file%.DISABLED}"
+        local disabled_name="${enabled_name}.DISABLED"
+
+        if [ -e "$enabled_name" ]; then
+            mv --no-clobber --verbose "$enabled_name" "$disabled_name"
+        elif [ -e "$disabled_name" ]; then
+            mv --no-clobber --verbose "$disabled_name" "$enabled_name"
+        else
+            echo "WARNING: Unable to locate '$enabled_name' or '$disabled_name'" >&2
+        fi
+    done
+}
+```
