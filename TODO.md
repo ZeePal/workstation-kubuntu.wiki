@@ -39,3 +39,4 @@ function mvd {
     done
 }
 ```
+* add `alias taa="terraform apply -parallelism=1000"`
