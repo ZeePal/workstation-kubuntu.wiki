@@ -40,3 +40,11 @@ function mvd {
 }
 ```
 * add `alias taa="terraform apply -parallelism=1000"`
+* move `$time` to first entry of `~/.config/starship.toml:format`
+* add to `~/.config/starship.toml`:
+```
+[time]
+disabled = false
+format = "[$time]($style) "
+time_format = "%H:%M"
+```
