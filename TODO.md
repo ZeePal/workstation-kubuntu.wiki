@@ -48,3 +48,4 @@ disabled = false
 format = "[$time]($style) "
 time_format = "%H:%M"
 ```
+* add `alias gssh='gcloud compute ssh --tunnel-through-iap'`
