@@ -49,3 +49,4 @@ format = "[$time]($style) "
 time_format = "%H:%M"
 ```
 * add `alias gssh='gcloud compute ssh --tunnel-through-iap'`
+* add `alias glogin='gcloud auth login --update-adc'`
