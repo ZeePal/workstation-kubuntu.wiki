@@ -12,18 +12,35 @@
 * `git config --global init.defaultBranch main`
 * add `s3 =\n    signature_version = s3v4` to `get_aws_sso_profiles`
 * add `apt install most`
-* add `alias man="PAGER=most man"`
 * add `pip install ipython`
 * add `~/.ipython/profile_default/startup/imports.py` (boto3, requests, re, etc)
 * investigate using https://github.com/rcaloras/bash-preexec to save the command before executing it
 * update alias `tp` with `-out plan.tfplan`
-* add `alias tpa="terraform apply -parallelism=1000 plan.tfplan"`
 * investigate into `gcloud beta terraform vet`
 * investigate bug in `get_aws_sso_profiles` for multiple alias's to same account
-* add alias/function for: `openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero`
-* add alias for: `shred -f -u -v -z --random-source=<(openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero)`
-* add alias `mvd` for:
+* add alias/function for: ``
+* move `$time` to first entry of `~/.config/starship.toml:format`
+* add to `~/.config/starship.toml`:
 ```
+[time]
+disabled = false
+format = "[$time]($style) "
+time_format = "%H:%M"
+```
+
+# Add Alias's
+```shell
+alias man="PAGER=most man"
+alias srm='shred -f -u -v -z --random-source=<(openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero)'
+alias taa="terraform apply -parallelism=1000"
+alias tpa="terraform apply -parallelism=1000 plan.tfplan"
+alias gssh='gcloud compute ssh --tunnel-through-iap'
+alias glogin='gcloud auth login --update-adc'
+alias gfa="git pull --ff-only --all"
+alias trm="rm -rf .terraform/ .terraform.lock.hcl"
+
+alias ?='openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero'
+
 function mvd {
     for file in "$@"; do
         local enabled_name="${file%.DISABLED}"
@@ -39,14 +56,3 @@ function mvd {
     done
 }
 ```
-* add `alias taa="terraform apply -parallelism=1000"`
-* move `$time` to first entry of `~/.config/starship.toml:format`
-* add to `~/.config/starship.toml`:
-```
-[time]
-disabled = false
-format = "[$time]($style) "
-time_format = "%H:%M"
-```
-* add `alias gssh='gcloud compute ssh --tunnel-through-iap'`
-* add `alias glogin='gcloud auth login --update-adc'`
