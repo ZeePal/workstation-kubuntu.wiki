@@ -37,7 +37,7 @@ alias glogin='gcloud auth login --update-adc'
 
 alias gfa="git pull --ff-only --all"
 alias gco="git checkout"
-alias gcom='git checkout "$(var="$(g branch -lr origin/HEAD)";echo "${var##*/}")"'
+alias gcom='git checkout "$(remote_default="$(git branch -lr origin/HEAD)";remote_default="${remote_default##*/}";echo "${remote_default:-main}")"'
 alias gcon="git checkout -b"
 
 alias taa="terraform apply -parallelism=1000"
