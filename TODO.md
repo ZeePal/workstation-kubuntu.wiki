@@ -32,11 +32,16 @@ time_format = "%H:%M"
 ```shell
 alias man="PAGER=most man"
 alias srm='shred -f -u -v -z --random-source=<(openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero)'
-alias taa="terraform apply -parallelism=1000"
-alias tpa="terraform apply -parallelism=1000 plan.tfplan"
 alias gssh='gcloud compute ssh --tunnel-through-iap'
 alias glogin='gcloud auth login --update-adc'
+
 alias gfa="git pull --ff-only --all"
+alias gco="git checkout"
+alias gcom='git checkout "$(var="$(g branch -lr origin/HEAD)";echo "${var##*/}")"'
+alias gcon="git checkout -b"
+
+alias taa="terraform apply -parallelism=1000"
+alias tpa="terraform apply -parallelism=1000 plan.tfplan"
 alias trm="rm -rf .terraform/ .terraform.lock.hcl"
 
 alias ?='openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero'
