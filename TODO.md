@@ -27,6 +27,11 @@ disabled = false
 format = "[$time]($style) "
 time_format = "%H:%M"
 ```
+* add to `~/.gitconfig`:
+```
+[push]
+	autoSetupRemote = true
+```
 
 # Add Alias's
 ```shell
