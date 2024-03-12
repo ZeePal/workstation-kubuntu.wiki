@@ -66,3 +66,6 @@ function mvd {
     done
 }
 ```
+
+# Add NeoVim Plugins
+- https://github.com/Afourcat/treesitter-terraform-doc.nvim
