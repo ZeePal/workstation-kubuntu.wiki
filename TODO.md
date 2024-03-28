@@ -32,6 +32,7 @@ time_format = "%H:%M"
 [push]
 	autoSetupRemote = true
 ```
+* investigate/add: https://docs.commonfate.io/granted/getting-started#installing-the-cli
 
 # Add Alias's
 ```shell
