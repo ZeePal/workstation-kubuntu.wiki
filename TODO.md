@@ -1,8 +1,6 @@
 * add: https://rtyley.github.io/bfg-repo-cleaner/
-* add: https://github.com/trufflesecurity/trufflehog
 * investigate/add pre-commit: https://github.com/gitleaks/gitleaks
-* investigate/add pre-commit: https://github.com/thoughtworks/talisman
-* add: trufflehog to git pre-commit hook like awslabs/git-secrets
+* investigate/add pre-commit: https://github.com/thoughtworks/talisma
 * create: cli to update all non-apt software (include easy opt-in update scripts)
 * look into: https://github.com/eth-p/bat-extras#scripts
 * look into: https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager-working-with-install-plugin.html#install-plugin-verify
