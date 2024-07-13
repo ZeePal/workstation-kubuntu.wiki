@@ -8,12 +8,9 @@
 * look into: ventoy
 * add `pip install ipython`
 * add `~/.ipython/profile_default/startup/imports.py` (boto3, requests, re, etc)
-* investigate using https://github.com/rcaloras/bash-preexec to save the command before executing it
-* investigate into `gcloud beta terraform vet`
 
 # Add Alias's
 ```shell
-alias ?='openssl enc -aes-128-ctr -pbkdf2 -nosalt -pass "pass:$(dd if=/dev/urandom bs=128 count=1 status=none |base64 -w 0)" </dev/zero'
 ```
 
 # Add NeoVim Plugins
