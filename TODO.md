@@ -1,3 +1,5 @@
+* investigate [stow](https://linux.die.net/man/8/stow)
+  * idea: [.dotfiles](https://github.com/ThePrimeagen/.dotfiles/blob/master/install)
 * add: https://rtyley.github.io/bfg-repo-cleaner/
 * investigate/add pre-commit: https://github.com/gitleaks/gitleaks
 * investigate/add pre-commit: https://github.com/thoughtworks/talisma
@@ -14,4 +16,5 @@
 ```
 
 # Add NeoVim Plugins
+- https://github.com/nvim-neo-tree/neo-tree.nvim
 - https://github.com/Afourcat/treesitter-terraform-doc.nvim
