@@ -1,5 +1,6 @@
 * race condition: cargo role requires cmake installed via apt
 
+* add draw.io
 * investigate [stow](https://linux.die.net/man/8/stow)
   * idea: [.dotfiles](https://github.com/ThePrimeagen/.dotfiles/blob/master/install)
 * add: https://rtyley.github.io/bfg-repo-cleaner/
