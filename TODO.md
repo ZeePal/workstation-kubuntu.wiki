@@ -19,7 +19,7 @@
 ```shell
 function gcd {
 	local g="/home/$USER/git"
-	if [ ! -f "$g/$1" ]; then
+	if [ ! -e "$g/$1" ]; then
 		(cd "$g" && gclone "$1")
 	fi
 	cd "$g/$1"
