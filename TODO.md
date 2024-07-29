@@ -17,7 +17,15 @@
 
 # Add Alias's
 ```shell
+function gcd {
+	local g="/home/$USER/git"
+	if [ ! -f "$g/$1" ]; then
+		(cd "$g" && gclone "$1")
+	fi
+	cd "$g/$1"
+}
 ```
+
 
 # Add NeoVim Plugins
 - https://github.com/nvim-neo-tree/neo-tree.nvim
