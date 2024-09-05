@@ -14,6 +14,7 @@
 * look into: ventoy
 * add `pip install ipython`
 * add `~/.ipython/profile_default/startup/imports.py` (boto3, requests, re, etc)
+* add `.venv` to `~/.config/git/ignore`
 
 # Add Alias's
 ```shell
