@@ -15,6 +15,7 @@
 * add `pip install ipython`
 * add `~/.ipython/profile_default/startup/imports.py` (boto3, requests, re, etc)
 * add `.venv` to `~/.config/git/ignore`
+* add `isort` to `pipx install`
 
 # Add Alias's
 ```shell
