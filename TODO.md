@@ -16,6 +16,7 @@
 * add `~/.ipython/profile_default/startup/imports.py` (boto3, requests, re, etc)
 * add `.venv` to `~/.config/git/ignore`
 * add `isort` to `pipx install`
+* update alacritty from `[shell] program = "tmux"` to `[terminal.shell] program = "tmux"`
 
 # Add Alias's
 ```shell
