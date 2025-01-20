@@ -17,6 +17,7 @@
 * add `.venv` to `~/.config/git/ignore`
 * add `isort` to `pipx install`
 * update alacritty from `[shell] program = "tmux"` to `[terminal.shell] program = "tmux"`
+* bump ripgreps `--max-columns` to 200
 
 # Add Alias's
 ```shell
