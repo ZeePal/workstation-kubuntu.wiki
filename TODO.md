@@ -18,6 +18,7 @@
 * add `isort` to `pipx install`
 * update alacritty from `[shell] program = "tmux"` to `[terminal.shell] program = "tmux"`
 * bump ripgreps `--max-columns` to 250
+* add apt install datamash gnuplot
 
 # Add Alias's
 ```shell
@@ -28,6 +29,7 @@ function gcd {
 	fi
 	cd "$g/$1"
 }
+alias plot='gnuplot -e "set terminal dumb 120,50; set output \"/dev/stdout\"; plot \"/dev/stdin\" notitle"'
 ```
 
 
